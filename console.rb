@@ -5,7 +5,7 @@
 class Console < Formula
   desc ""
   homepage ""
-  version "2.12.0"
+  version "2.13.0"
 
   depends_on "helm"
   depends_on "kubernetes-cli"
@@ -13,16 +13,16 @@ class Console < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/platformplane/console/releases/download/v2.12.0/console_2.12.0_darwin_amd64.tar.gz"
-      sha256 "7d31342805c6182dc2c6d1b4a78c56afb2563de0a7b5e2e9b02478bf51ad7a4c"
+      url "https://github.com/platformplane/console/releases/download/v2.13.0/console_2.13.0_darwin_amd64.tar.gz"
+      sha256 "8de24128020aebb3583287e2b0d3c815174456d69ae369674ed15dcc624a560c"
 
       define_method(:install) do
         bin.install "console"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/platformplane/console/releases/download/v2.12.0/console_2.12.0_darwin_arm64.tar.gz"
-      sha256 "e76345e9846fef763b643dd42dd7a2419c3cdef4238ec737659d48ba3c18e0c0"
+      url "https://github.com/platformplane/console/releases/download/v2.13.0/console_2.13.0_darwin_arm64.tar.gz"
+      sha256 "55dac0fd2fb8312ddc608b7a5a66045d17f6a8f75767d9a07f42f3731ab84852"
 
       define_method(:install) do
         bin.install "console"
@@ -32,15 +32,15 @@ class Console < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/platformplane/console/releases/download/v2.12.0/console_2.12.0_linux_amd64.tar.gz"
-      sha256 "176e85c1b5066a98610b3da76ee88c96de1fe3b50df2d3b3a67c2163fedd0074"
+      url "https://github.com/platformplane/console/releases/download/v2.13.0/console_2.13.0_linux_amd64.tar.gz"
+      sha256 "f212e56fe960bf49e5fe4296c4cf722649d6777067049952dd813e29182161af"
       define_method(:install) do
         bin.install "console"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/platformplane/console/releases/download/v2.12.0/console_2.12.0_linux_arm64.tar.gz"
-      sha256 "30103d1e8a1d4240d3059db256dbbf5456865f64ba37677b99f935fa233dca94"
+      url "https://github.com/platformplane/console/releases/download/v2.13.0/console_2.13.0_linux_arm64.tar.gz"
+      sha256 "62f31413d3cdc418758eb7cabb327253a914ab968aa8472de7a1d8e4c373030f"
       define_method(:install) do
         bin.install "console"
       end
